@@ -8,13 +8,15 @@ This directory contains historical ZAMICORE specifications and source artifacts 
 - Their restoration preserves historical content; it does not assert that the code compiles, runs, or implements every accompanying design claim.
 - Original Git objects remain available through their source commits and blob identities.
 - Normalized archive filenames are used where the original names were ambiguous or lacked an extension. File contents are copied unchanged from the recorded Git blobs.
-- Historical revisions of the stratum format are kept separately rather than silently replacing one another.
+- Historical revisions of the stratum format and evolving specifications are kept separately rather than silently replacing one another.
 
 ## Contents
 
 - `specifications/early/` — early state-vector and evolving architecture drafts.
 - `specifications/master-architecture-v1/` — integrated Master Architecture v1.0, including the historical Q1–Q4 memory model.
-- `specifications/v2.3/` — v2.3 master specification and drift-related supplements.
+- `specifications/v2.3/` — initial and updated waveguide v2.3 specification snapshots, plus drift-related supplements.
+- `specifications/expanded/` — includes the separate early cognitive-OS overview; it is not the waveguide v2.3 master text.
+- `specifications/early/` — includes two snapshots of the evolving `SPEC_DRAFT.md`.
 - `specifications/expanded/` — later expanded architecture documents and summaries.
 - `source/include/` — historical C interface and format artifacts.
 - `source/io/`, `source/math/`, `source/verification/` — historical source files.
