@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this software or methodology in your research, please cite it as below."
+message: "If you use this research repository or its materials, please cite it as follows."
 authors:
-  - family-names: "YourLastName"
-    given-names: "YourFirstName"
-title: "Reasoning Regime Experiment (RRE): Hidden State Trajectories and Topological Invariants in LLM Code Generation"
+  - name: "bibishaki"
+title: "ZAMICORE: Research on Structured Computational Systems"
 version: 0.1.0
 date-released: 2026-10-02
-url: "https://github.com/your-username/rre-reasoning-regimes"
+url: "https://github.com/bibishaki/zamicore"
+license: "BSD-2-Clause"
