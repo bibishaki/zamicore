@@ -53,7 +53,7 @@ The historical tree immediately before the September 9 cleanup contained:
 Relevant history:
 - [v2.3 master specification](https://github.com/bibishaki/zamicore/commit/6a03145156cdab51886d656f8c366111ecc22bd1);
 - [v2.3 storage/I/O expansion](https://github.com/bibishaki/zamicore/commit/4a643ffcb7035d33df6e623002feb6652dff632f);
-- [drift-zone and waveguide-related additions](https://github.com/bibishaki/zamicore/commit/483d854c95) and [frame-buffer work](https://github.com/bibishaki/zamicore/commit/a912e99720).
+- [drift-zone and waveguide-related additions](https://github.com/bibishaki/zamicore/commit/483d854c95840b5ff02b5a8420760617afd88357) and [frame-buffer work](https://github.com/bibishaki/zamicore/commit/a912e99720935de6802dac9d2c9a0b8ccecde82a).
 
 **Classification:** one historical ZAMICORE technical line, best separated into:
 1. waveguide and inference model;
