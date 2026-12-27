@@ -1,7 +1,7 @@
 {
-  "title": "ZAMICORE: Deterministic Cognitive Operating System on FreeBSD and OpenZFS",
+  "title": "ZAMICORE: Research on Structured Computational Systems",
   "upload_type": "software",
-  "description": "Deterministic cognitive OS architecture decoupling logic, memory, and reasoning from neural weights using OpenZFS 4KB strata.",
+  "description": "An independent research repository preserving exploratory work on structured computational systems, state representation, information organization, and dynamic processing. The repository contains historical research specifications and source artifacts from different stages; their presence does not imply a unified or validated implementation.",
   "creators": [
     {
       "name": "bibishaki",
