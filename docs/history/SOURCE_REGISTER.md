@@ -50,3 +50,15 @@ This register records provenance, not validation. A Git blob proves that a file 
 - The evolving `SPEC_DRAFT.md` is preserved in two snapshots: the expanded 600 KB version and an earlier 148 KB master-architecture snapshot.
 - The 4 KB stratum header also has at least two historical revisions, both retained separately.
 - These files were restored by reusing their original Git blob objects. Their archived blob IDs therefore match the historical source IDs.
+
+
+## RRE and root scaffolding archived during repository cleanup
+
+| Historical path | Historical blob SHA | Source snapshot | Classification | Archived destination |
+|---|---|---|---|---|
+| `README.md` (RRE description) | `0cb181a401d6348313e5a546ea5d8bada9c6143b` | `main` at `6f09c9e1f6c40f3fae05af2a56c5713ce429d4f4` | RRE overview and proposed Python package structure; implementation not confirmed in this repository | `archive/research/rre/RRE_historical_README.md` |
+| `tests/test_smoke.py` | `c95d551933c8cd8b89393342265f73f2f8efa2f2` | Same `main` snapshot | Smoke-test scaffold importing modules absent from the repository tree | `archive/research/rre/tests/test_smoke.py` |
+| `workflows/ci.yml` | `bf746d69adff16a6d4a3c42bf49a2cd326ae0362` | Same `main` snapshot | Historical CI draft; stored under `workflows/`, not GitHub's active `.github/workflows/` path | `archive/research/rre/ci.yml` |
+| `Makefile` | `c9313f4d3d2200f08cc6d010c701f9adb6860e74` | Same `main` snapshot | Historical C verification build recipe; references a source path absent from the current root tree | `archive/source/build/Makefile_historical` |
+
+The root copies of these scaffolding files were removed from the organization branch only after archival copies were created. This does not claim that RRE or the C verification prototype was successfully built or tested.
