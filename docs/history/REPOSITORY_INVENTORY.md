@@ -141,13 +141,20 @@ Source code artifacts should be kept separate from prose specifications, for exa
 - The DOI-linked Zenodo archive has not been inspected. No claims are made here about its contents.
 - No changes have been made to `main`, the existing release, tags, Astra, or any other project.
 
-## 6. Next steps
+## 6. Work completed on the organization branch
 
-1. Complete a file-by-file source register with original path, source commit, blob identity, document type, topic, and proposed destination.
-2. Resolve duplicate and evolving specification versions without discarding any historical revision.
-3. Restore selected historical materials into clearly named archive folders on `maintenance/repository-organization`, retaining provenance links.
-4. Separate the RRE description from the ZAMICORE historical architecture only after confirming the intended repository boundary and locating the RRE source, if available.
-5. Prepare a concise public-facing root README only after the archive layout is complete and reviewed.
-6. Review the resulting branch before considering any change to `main`.
+1. A file-level source register was created with original paths, source blob identities, provenance links, classifications and archive destinations.
+2. Multiple revisions of the evolving specifications and stratum format were retained separately.
+3. Historical specification and source artifacts were restored under `archive/` by reusing their original Git blob objects.
+4. The RRE description, test scaffold, CI draft and legacy Makefile were copied into the archive. Their stale root copies were removed from the organization branch after archival.
+5. The root README was replaced with a deliberately general technical overview. Citation and future Zenodo metadata were aligned with the repository's current archival/research role.
 
-**No historical source file is deleted by this inventory.**
+## 7. Remaining review before any change to main
+
+1. Review the public-facing README, archive index, citation metadata and source register as one coherent set.
+2. Decide whether the archived technical material is appropriate to expose in the public repository branch or whether selected historical material should remain outside the public tree.
+3. Check any licensing implications for specific historical artifacts before further redistribution.
+4. Confirm whether the historical `v0.1.0` release and Zenodo record should remain as they are; no release or tag changes have been made.
+5. Only after explicit approval, consider merging the organization branch into `main`.
+
+**No historical source blob was rewritten.** Root scaffolding was removed only after its original blob had been preserved under `archive/`.
